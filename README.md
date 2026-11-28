@@ -12,11 +12,11 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-Pizza history: AI agent’s cardless purchase is a first for UK
+AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe
 --------------------
-Hackers reportedly breach US air force’s flagship cloud computing platform
+Woman ‘traumatised’ by Sainsbury’s shoplifting ban after staff facial recognition error
 --------------------
-Meta whistleblower calls on Burnham to go further with ban on NDAs
+Department for Work and Pensions confirms cyber-attack on its systems
 --------------------
 <!-- AI NEWS END -->
 

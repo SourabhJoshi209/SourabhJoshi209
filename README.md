@@ -14,9 +14,9 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 <!-- AI NEWS START -->
 AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe
 --------------------
-Woman ‘traumatised’ by Sainsbury’s shoplifting ban after staff facial recognition error
+Who will reap the riches of the AI Gilded Age?
 --------------------
-Department for Work and Pensions confirms cyber-attack on its systems
+Senior minister warns of risk of more cyber-attacks amid DWP hack fallout
 --------------------
 <!-- AI NEWS END -->
 

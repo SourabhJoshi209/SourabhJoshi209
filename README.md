@@ -12,11 +12,11 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe
+Anthropic to announce it has cracked advanced data protection encryption
 --------------------
-Who will reap the riches of the AI Gilded Age?
+DWP hack was enabled by AI, Andy Burnham tells MPs
 --------------------
-Senior minister warns of risk of more cyber-attacks amid DWP hack fallout
+What is Anthropic’s encryption breakthrough and how will it affect data security?
 --------------------
 <!-- AI NEWS END -->
 

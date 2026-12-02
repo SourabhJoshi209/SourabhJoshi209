@@ -12,12 +12,7 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-Anthropic to announce it has cracked advanced data protection encryption
---------------------
-DWP hack was enabled by AI, Andy Burnham tells MPs
---------------------
-What is Anthropic’s encryption breakthrough and how will it affect data security?
---------------------
+
 <!-- AI NEWS END -->
 
 

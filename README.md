@@ -12,7 +12,12 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-
+‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption
+--------------------
+US lawmakers say Nvidia’s top lawyer ‘absolutely’ contradicted Huang in closed-door testimony
+--------------------
+Anthropic announced its AI had cracked encryption. Here’s why not to panic
+--------------------
 <!-- AI NEWS END -->
 
 

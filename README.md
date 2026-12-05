@@ -12,7 +12,12 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-
+MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare
+--------------------
+Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need
+--------------------
+How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks
+--------------------
 <!-- AI NEWS END -->
 
 

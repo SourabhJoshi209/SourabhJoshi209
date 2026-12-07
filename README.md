@@ -12,11 +12,11 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-UK business secretary rejects calls for new law to regulate AI
---------------------
-‘Unified across the political spectrum’: protesters march in London to demand AI regulation
+Elon Musk’s Tesla and SpaceX end merger talks
 --------------------
 MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare
+--------------------
+How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks
 --------------------
 <!-- AI NEWS END -->
 

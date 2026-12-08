@@ -12,11 +12,11 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-Elon Musk’s Tesla and SpaceX end merger talks
+Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed
 --------------------
-MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare
+‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material
 --------------------
-How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks
+Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’
 --------------------
 <!-- AI NEWS END -->
 

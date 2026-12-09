@@ -12,11 +12,11 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-Chinese CEO accused of diverting AI chips to China on behalf of Megaspeed
+Instagram launches algorithm offensive in push to maintain control of Australian feeds
 --------------------
-‘Build a preteen’: how innocent photos of children are being turned into explicit sexual abuse material
+ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack
 --------------------
-Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’
+Chinese open-weight AI found to be as good at cyber-attacks as restricted US models
 --------------------
 <!-- AI NEWS END -->
 

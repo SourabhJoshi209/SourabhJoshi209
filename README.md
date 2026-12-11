@@ -12,12 +12,7 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-Instagram launches algorithm offensive in push to maintain control of Australian feeds
---------------------
-ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack
---------------------
-Chinese open-weight AI found to be as good at cyber-attacks as restricted US models
---------------------
+
 <!-- AI NEWS END -->
 
 

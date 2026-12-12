@@ -12,7 +12,12 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-
+AI is about to bestow income inequality we’ve never seen before
+--------------------
+Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space
+--------------------
+Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks
+--------------------
 <!-- AI NEWS END -->
 
 

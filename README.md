@@ -12,11 +12,11 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-UK’s nuclear agency forced to suspend operations after cybersecurity breach
+‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?
+--------------------
+AI keeps stranding hikers in the wilderness: ‘Talk to a human’
 --------------------
 Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space
---------------------
-Premier Inn, Gumtree and Jet2 among companies hit by latest cyber-attacks
 --------------------
 <!-- AI NEWS END -->
 

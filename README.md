@@ -12,11 +12,11 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-‘It’s jingoistic butt rock’: why has this AI slop Viking video won over the internet?
+Microsoft outages cancel flights in India and disrupt range of services in Europe
 --------------------
-AI keeps stranding hikers in the wilderness: ‘Talk to a human’
+Russian crypto operators fight extradition from Australia over alleged North Korean-sponsored cybercrime
 --------------------
-Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space
+How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK
 --------------------
 <!-- AI NEWS END -->
 

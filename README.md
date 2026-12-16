@@ -12,11 +12,11 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-Microsoft outages cancel flights in India and disrupt range of services in Europe
+Albanese calls national cabinet meeting amid cyber-attack crisis – and dodges G20 ceiling snafu
 --------------------
-Russian crypto operators fight extradition from Australia over alleged North Korean-sponsored cybercrime
+Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact
 --------------------
-How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK
+Probability has become a menace - but I refuse to be predicted
 --------------------
 <!-- AI NEWS END -->
 

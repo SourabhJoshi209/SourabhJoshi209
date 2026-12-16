@@ -12,11 +12,11 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-Albanese calls national cabinet meeting amid cyber-attack crisis – and dodges G20 ceiling snafu
+Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’
 --------------------
-Trump rejects AI restrictions ‘to protect brilliant geniuses’ as UK seeks international safety pact
+God’s rainmakers: the Christian tech bros who believe they can reindustrialise America
 --------------------
-Probability has become a menace - but I refuse to be predicted
+Have you protected your passwords? What to do if you’re caught in a data hack
 --------------------
 <!-- AI NEWS END -->
 

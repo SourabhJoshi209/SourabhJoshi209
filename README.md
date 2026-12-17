@@ -12,11 +12,11 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
+TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app
+--------------------
 Nvidia’s Jensen Huang ‘admits to more affairs with foreign nationals’
 --------------------
-God’s rainmakers: the Christian tech bros who believe they can reindustrialise America
---------------------
-Have you protected your passwords? What to do if you’re caught in a data hack
+Meta planned to scan and destroy books to train AI systems, documents show
 --------------------
 <!-- AI NEWS END -->
 

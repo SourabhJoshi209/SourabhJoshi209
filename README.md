@@ -12,11 +12,11 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
+How long can organisations keep your data, and should you be concerned?
+--------------------
 Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown
 --------------------
 Modelling agencies urge fashion brands to disclose use of AI-generated models
---------------------
-Anthropic paid UK staff £1.2m on average last year
 --------------------
 <!-- AI NEWS END -->
 

@@ -14,9 +14,9 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 <!-- AI NEWS START -->
 OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry
 --------------------
-Modelling agencies urge fashion brands to disclose use of AI-generated models
+‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death
 --------------------
-What is Yotpo? The third-party company in every cyber-attack email notice
+AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows
 --------------------
 <!-- AI NEWS END -->
 

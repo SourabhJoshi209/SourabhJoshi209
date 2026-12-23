@@ -12,11 +12,11 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
+Cancelled Nvidia orders spark glut in secondhand AI chip market
+--------------------
 OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry
 --------------------
-‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death
---------------------
-AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows
+Pension provider Fidelity says customer data stolen in cyber-attack
 --------------------
 <!-- AI NEWS END -->
 

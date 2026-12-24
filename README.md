@@ -12,12 +12,7 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-Cancelled Nvidia orders spark glut in secondhand AI chip market
---------------------
-OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry
---------------------
-Pension provider Fidelity says customer data stolen in cyber-attack
---------------------
+
 <!-- AI NEWS END -->
 
 

@@ -12,7 +12,12 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-
+Dutch court bans sale of Meta smart glasses over personal privacy concerns
+--------------------
+I tried to delete my online accounts to protect myself from cyber-attacks. Here’s what happened
+--------------------
+Cancelled Nvidia orders spark glut in secondhand AI chip market
+--------------------
 <!-- AI NEWS END -->
 
 

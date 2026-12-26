@@ -12,11 +12,11 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-Dutch court bans sale of Meta smart glasses over personal privacy concerns
+If AI is so good, why is no one using it?
 --------------------
-I tried to delete my online accounts to protect myself from cyber-attacks. Here’s what happened
+Leave big tech behind! How to replace Amazon, Google, X, Meta, Apple – and more
 --------------------
-Cancelled Nvidia orders spark glut in secondhand AI chip market
+Cash for cachet: tech bros are buying their way into fashion and film
 --------------------
 <!-- AI NEWS END -->
 

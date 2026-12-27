@@ -12,12 +12,7 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-If AI is so good, why is no one using it?
---------------------
-Leave big tech behind! How to replace Amazon, Google, X, Meta, Apple – and more
---------------------
-Cash for cachet: tech bros are buying their way into fashion and film
---------------------
+
 <!-- AI NEWS END -->
 
 

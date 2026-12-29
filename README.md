@@ -12,7 +12,12 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-
+UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed
+--------------------
+Coroner urges action on ‘harmful algorithms’ after death of girl, 14, by suicide
+--------------------
+Google says hackers stole code linked to Gemini AI models over Christmas
+--------------------
 <!-- AI NEWS END -->
 
 

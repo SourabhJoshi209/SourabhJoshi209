@@ -12,11 +12,11 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed
+Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI
 --------------------
-Coroner urges action on ‘harmful algorithms’ after death of girl, 14, by suicide
+Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026
 --------------------
-Google says hackers stole code linked to Gemini AI models over Christmas
+AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert
 --------------------
 <!-- AI NEWS END -->
 

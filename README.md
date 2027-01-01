@@ -12,12 +12,7 @@ Data Engineer | 3.8+ years of experience in building scalable data pipelines, ET
 
 ## 🚀 Latest AI News
 <!-- AI NEWS START -->
-Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation
---------------------
-Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI
---------------------
-Trump as Christ and a robot kicking a child: seven dumb AI moments in 2026
---------------------
+
 <!-- AI NEWS END -->
 
 
